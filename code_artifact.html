@@ -1,0 +1,1517 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>СтройШмель — Ремонт квартир в Иркутске по договору</title>
+  <meta name="description" content="СтройШмель (Шмель Строй) — профессиональный ремонт квартир в Иркутске. Более 10 лет опыта, проверенная команда мастеров и официальная работа по договору. Звоните: +7 (902) 560-78-40." />
+  <meta name="keywords" content="ремонт квартир Иркутск, СтройШмель, Шмель Строй, капитальный ремонт, косметический ремонт, ремонт под ключ Иркутск, черновая отделка, чистовая отделка" />
+  <meta property="og:title" content="СтройШмель — Ремонт квартир, которому можно доверять" />
+  <meta property="og:description" content="Более 10 лет опыта, проверенная команда мастеров и официальная работа по договору. Иркутск, Челябинская ул., 29/4." />
+  <meta property="og:type" content="website" />
+
+  <!-- Google Fonts: Manrope & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            display: ['Manrope', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              yellow: '#FACC15',
+              honey: '#EAB308',
+              amber: '#D97706',
+              dark: '#141518',
+              graphite: '#1E2025',
+              surface: '#F6F7F8',
+            }
+          },
+          boxShadow: {
+            'soft': '0 10px 40px -10px rgba(20, 21, 24, 0.08)',
+            'card': '0 4px 24px -4px rgba(20, 21, 24, 0.05)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /* Базовые настройки и плавная типографика */
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      color: #141518;
+      background-color: #FFFFFF;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4, .font-display {
+      font-family: 'Manrope', system-ui, sans-serif;
+    }
+
+    /* Тонкий геометричный паттерн сот для деликатных фоновых акцентов */
+    .hex-subtle-bg {
+      background-image: url("data:image/svg+xml,%3Csvg width='56' height='98' viewBox='0 0 56 98' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M28 66L0 50L0 16L28 0L56 16L56 50L28 66L28 100' fill='none' stroke='%23141518' stroke-opacity='0.035' stroke-width='1'/%3E%3Cpath d='M28 0L28 34L0 50L0 84L28 100L56 84L56 50L28 34' fill='none' stroke='%23141518' stroke-opacity='0.035' stroke-width='1'/%3E%3C/svg%3E");
+    }
+
+    /* Анимация появления элементов при скролле */
+    .reveal {
+      opacity: 0;
+      transform: translateY(22px);
+      transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Плавный зум изображений при наведении */
+    .img-zoom-wrap {
+      overflow: hidden;
+    }
+    .img-zoom-wrap img {
+      transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .group:hover .img-zoom-wrap img {
+      transform: scale(1.04);
+    }
+
+    /* Кастомный скроллбар */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #F6F7F8;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #CBD5E1;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #94A3B8;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-brand-yellow selection:text-brand-dark pb-20 lg:pb-0">
+
+  <!-- ==================== ШАПКА САЙТА (HEADER) ==================== -->
+  <header id="top-header" class="sticky top-0 z-40 w-full bg-white/95 backdrop-blur-md border-b border-gray-100 transition-shadow duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        
+        <!-- Логотип СтройШмель (минималистичный архитектурный гексагон) -->
+        <a href="#" class="flex items-center gap-3 group focus:outline-none" aria-label="СтройШмель — На главную">
+          <div class="w-10 h-10 rounded-xl bg-brand-dark flex items-center justify-center relative overflow-hidden transition-transform duration-300 group-hover:scale-105">
+            <!-- Геометричная сота / архитектурный контур -->
+            <svg class="w-6 h-6 text-brand-yellow" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M14 2.5L24 8.2735V19.7265L14 25.5L4 19.7265V8.2735L14 2.5Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+              <path d="M14 9.5L18.5 12.1V17.3L14 19.9L9.5 17.3V12.1L14 9.5Z" fill="currentColor"/>
+              <path d="M14 2.5V9.5M24 8.2735L18.5 12.1M4 8.2735L9.5 12.1" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-display font-extrabold text-xl tracking-tight text-brand-dark leading-none">
+              Строй<span class="text-brand-amber">Шмель</span>
+            </span>
+            <span class="text-[11px] font-medium text-gray-500 tracking-wide uppercase mt-1">
+              Ремонт квартир • Иркутск
+            </span>
+          </div>
+        </a>
+
+        <!-- Десктопная навигация -->
+        <nav class="hidden xl:flex items-center gap-7" aria-label="Основная навигация">
+          <a href="#services" class="text-sm font-medium text-gray-700 hover:text-brand-dark transition-colors">Услуги</a>
+          <a href="#gallery" class="text-sm font-medium text-gray-700 hover:text-brand-dark transition-colors">Примеры интерьеров</a>
+          <a href="#about" class="text-sm font-medium text-gray-700 hover:text-brand-dark transition-colors">О компании</a>
+          <a href="#advantages" class="text-sm font-medium text-gray-700 hover:text-brand-dark transition-colors">Преимущества</a>
+          <a href="#process" class="text-sm font-medium text-gray-700 hover:text-brand-dark transition-colors">Этапы работы</a>
+          <a href="#contacts" class="text-sm font-medium text-gray-700 hover:text-brand-dark transition-colors">Контакты</a>
+        </nav>
+
+        <!-- Контакты и CTA в шапке -->
+        <div class="hidden md:flex items-center gap-5">
+          <div class="text-right">
+            <a href="tel:+79025607840" class="font-display font-bold text-base text-brand-dark hover:text-brand-amber transition-colors block">
+              +7 (902) 560-78-40
+            </a>
+            <span class="text-xs text-gray-500 block">Ежедневно с 9:00 до 19:00</span>
+          </div>
+          <button type="button" onclick="openLeadModal('Обсуждение ремонта')" class="inline-flex items-center justify-center px-5 py-2.5 rounded-xl bg-brand-yellow hover:bg-brand-honey text-brand-dark font-display font-bold text-sm transition-all duration-200 shadow-sm hover:shadow active:scale-[0.98]">
+            Обсудить ремонт
+          </button>
+        </div>
+
+        <!-- Кнопка мобильного меню -->
+        <button id="mobile-menu-btn" type="button" class="xl:hidden p-2.5 rounded-xl text-brand-dark hover:bg-gray-100 transition-colors focus:outline-none" aria-label="Открыть меню" aria-expanded="false">
+          <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+          <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Выпадающее мобильное меню -->
+    <div id="mobile-menu" class="hidden xl:hidden bg-white border-t border-gray-100 shadow-lg">
+      <div class="max-w-7xl mx-auto px-4 pt-4 pb-6 space-y-4">
+        <nav class="flex flex-col space-y-1" aria-label="Мобильная навигация">
+          <a href="#services" class="mobile-nav-link px-3 py-2.5 rounded-xl text-base font-medium text-gray-800 hover:bg-brand-surface">Услуги</a>
+          <a href="#gallery" class="mobile-nav-link px-3 py-2.5 rounded-xl text-base font-medium text-gray-800 hover:bg-brand-surface">Примеры интерьеров</a>
+          <a href="#about" class="mobile-nav-link px-3 py-2.5 rounded-xl text-base font-medium text-gray-800 hover:bg-brand-surface">О компании</a>
+          <a href="#advantages" class="mobile-nav-link px-3 py-2.5 rounded-xl text-base font-medium text-gray-800 hover:bg-brand-surface">Почему выбирают нас</a>
+          <a href="#process" class="mobile-nav-link px-3 py-2.5 rounded-xl text-base font-medium text-gray-800 hover:bg-brand-surface">Как мы работаем</a>
+          <a href="#contacts" class="mobile-nav-link px-3 py-2.5 rounded-xl text-base font-medium text-gray-800 hover:bg-brand-surface">Контакты</a>
+        </nav>
+        <div class="pt-3 border-t border-gray-100 flex flex-col sm:flex-row sm:items-center justify-between gap-4 px-3">
+          <div>
+            <a href="tel:+79025607840" class="font-display font-bold text-lg text-brand-dark block">+7 (902) 560-78-40</a>
+            <span class="text-xs text-gray-500">г. Иркутск, Челябинская ул., 29/4 • 9:00–19:00</span>
+          </div>
+          <button type="button" onclick="closeMobileMenu(); openLeadModal('Обсуждение ремонта');" class="w-full sm:w-auto px-5 py-3 rounded-xl bg-brand-yellow hover:bg-brand-honey text-brand-dark font-display font-bold text-sm text-center">
+            Обсудить ремонт
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== 1. ГЛАВНЫЙ ЭКРАН (HERO) ==================== -->
+    <section class="relative overflow-hidden bg-brand-surface pt-8 pb-16 sm:pt-12 sm:pb-24 lg:pt-16 lg:pb-28 hex-subtle-bg">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          
+          <!-- Левая колонка: Текст и кнопки -->
+          <div class="lg:col-span-6 space-y-7">
+            <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-white border border-gray-200/80 shadow-xs">
+              <span class="w-2 h-2 rounded-full bg-brand-amber"></span>
+              <span class="text-xs sm:text-sm font-medium text-gray-700">Строительная компания в Иркутске</span>
+            </div>
+
+            <h1 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-[54px] text-brand-dark tracking-tight leading-[1.12]">
+              Ремонт квартир, которому можно <span class="relative inline-block">
+                <span class="relative z-10">доверять</span>
+                <span class="absolute bottom-1 left-0 w-full h-3 bg-brand-yellow/70 -z-0 rounded-sm"></span>
+              </span>
+            </h1>
+
+            <p class="text-base sm:text-lg lg:text-xl text-gray-600 leading-relaxed max-w-xl">
+              Более 10 лет опыта, проверенная команда мастеров и официальная работа по договору.
+            </p>
+
+            <!-- Кнопки действия -->
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 pt-1">
+              <button type="button" onclick="openLeadModal('Обсуждение ремонта')" class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-2xl bg-brand-yellow hover:bg-brand-honey text-brand-dark font-display font-bold text-base transition-all duration-200 shadow-sm hover:shadow-md active:scale-[0.99]">
+                <span>Обсудить ремонт</span>
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                </svg>
+              </button>
+
+              <a href="tel:+79025607840" class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-2xl bg-brand-dark hover:bg-brand-graphite text-white font-display font-bold text-base transition-all duration-200 shadow-sm hover:shadow-md active:scale-[0.99]">
+                <svg class="w-5 h-5 text-brand-yellow" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                </svg>
+                <span>Позвонить нам</span>
+              </a>
+            </div>
+
+            <!-- Строка с 3 преимуществами -->
+            <div class="pt-6 border-t border-gray-200/80 grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <div class="flex items-center gap-3">
+                <div class="w-9 h-9 rounded-xl bg-brand-yellow/25 text-brand-dark flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5 text-brand-amber" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                  </svg>
+                </div>
+                <span class="text-sm font-semibold text-brand-dark leading-snug">Более 10 лет опыта</span>
+              </div>
+
+              <div class="flex items-center gap-3">
+                <div class="w-9 h-9 rounded-xl bg-brand-yellow/25 text-brand-dark flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5 text-brand-amber" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                  </svg>
+                </div>
+                <span class="text-sm font-semibold text-brand-dark leading-snug">Работа по договору</span>
+              </div>
+
+              <div class="flex items-center gap-3">
+                <div class="w-9 h-9 rounded-xl bg-brand-yellow/25 text-brand-dark flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5 text-brand-amber" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/>
+                  </svg>
+                </div>
+                <span class="text-sm font-semibold text-brand-dark leading-snug">Команда проверенных мастеров</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Правая колонка: Фото современного интерьера после ремонта -->
+          <div class="lg:col-span-6">
+            <div class="relative rounded-3xl overflow-hidden shadow-soft bg-gray-200 aspect-[4/3] sm:aspect-[16/11] lg:aspect-[5/4]">
+              <img 
+                src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=85" 
+                alt="Современный светлый интерьер гостиной после качественного ремонта" 
+                class="w-full h-full object-cover"
+                onerror="this.src='https://placehold.co/1200x960/1E2025/FACC15?text=СтройШмель+—+Ремонт+квартир'"
+              />
+              <!-- Аккуратная плашка поверх фото (без выдуманных цифр, только реальные данные) -->
+              <div class="absolute bottom-4 left-4 right-4 sm:bottom-6 sm:left-6 sm:right-auto bg-brand-dark/90 backdrop-blur-md text-white px-5 py-4 rounded-2xl border border-white/10 max-w-xs">
+                <div class="flex items-center gap-3">
+                  <div class="w-2.5 h-2.5 rounded-full bg-brand-yellow shrink-0"></div>
+                  <p class="font-display font-bold text-sm">СтройШмель • Иркутск</p>
+                </div>
+                <p class="text-xs text-gray-300 mt-1 leading-relaxed">
+                  Официальный подход, понятные этапы и ответственное отношение к каждой квартире.
+                </p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 2. УСЛУГИ ==================== -->
+    <section id="services" class="py-20 sm:py-28 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="max-w-2xl reveal">
+          <span class="inline-block text-xs font-bold uppercase tracking-widest text-brand-amber mb-3">Направления работы</span>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-brand-dark tracking-tight">
+            Услуги по ремонту квартир
+          </h2>
+          <p class="mt-4 text-base sm:text-lg text-gray-600 leading-relaxed">
+            Выполняем как комплексный ремонт квартир, так и отдельные виды строительно-отделочных работ в Иркутске.
+          </p>
+        </div>
+
+        <!-- Сетка из 6 карточек услуг (каждая со своим уникальным фото, без выдуманных цен) -->
+        <div class="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7">
+          
+          <!-- Услуга 1: Косметический ремонт -->
+          <article class="group reveal bg-white rounded-3xl border border-gray-200/80 overflow-hidden shadow-card hover:shadow-soft transition-all duration-300 flex flex-col">
+            <div class="img-zoom-wrap aspect-[16/10] bg-gray-100">
+              <img 
+                src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=900&q=80" 
+                alt="Косметический ремонт квартир" 
+                loading="lazy"
+                class="w-full h-full object-cover"
+                onerror="this.src='https://placehold.co/800x500/F6F7F8/141518?text=Косметический+ремонт'"
+              />
+            </div>
+            <div class="p-6 sm:p-7 flex-1 flex flex-col justify-between">
+              <div>
+                <h3 class="font-display font-bold text-xl text-brand-dark group-hover:text-brand-amber transition-colors">
+                  Косметический ремонт квартир
+                </h3>
+                <p class="mt-3 text-sm sm:text-base text-gray-600 leading-relaxed">
+                  Обновление интерьера без перепланировки: подготовка поверхностей, поклейка обоев, покраска стен и потолков, укладка напольных покрытий и замена плинтусов.
+                </p>
+              </div>
+              <div class="mt-6 pt-4 border-t border-gray-100">
+                <button type="button" onclick="openLeadModal('Косметический ремонт квартир')" class="inline-flex items-center gap-2 text-sm font-display font-bold text-brand-dark hover:text-brand-amber transition-colors">
+                  <span>Обсудить задачу</span>
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Услуга 2: Капитальный ремонт -->
+          <article class="group reveal bg-white rounded-3xl border border-gray-200/80 overflow-hidden shadow-card hover:shadow-soft transition-all duration-300 flex flex-col">
+            <div class="img-zoom-wrap aspect-[16/10] bg-gray-100">
+              <img 
+                src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=900&q=80" 
+                alt="Капитальный ремонт квартир" 
+                loading="lazy"
+                class="w-full h-full object-cover"
+                onerror="this.src='https://placehold.co/800x500/F6F7F8/141518?text=Капитальный+ремонт'"
+              />
+            </div>
+            <div class="p-6 sm:p-7 flex-1 flex flex-col justify-between">
+              <div>
+                <h3 class="font-display font-bold text-xl text-brand-dark group-hover:text-brand-amber transition-colors">
+                  Капитальный ремонт
+                </h3>
+                <p class="mt-3 text-sm sm:text-base text-gray-600 leading-relaxed">
+                  Глубокое обновление квартиры: демонтаж старых покрытий, выравнивание стен и полов, замена инженерных коммуникаций, электропроводки и полная чистовая отделка.
+                </p>
+              </div>
+              <div class="mt-6 pt-4 border-t border-gray-100">
+                <button type="button" onclick="openLeadModal('Капитальный ремонт')" class="inline-flex items-center gap-2 text-sm font-display font-bold text-brand-dark hover:text-brand-amber transition-colors">
+                  <span>Обсудить задачу</span>
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Услуга 3: Ремонт под ключ -->
+          <article class="group reveal bg-white rounded-3xl border border-gray-200/80 overflow-hidden shadow-card hover:shadow-soft transition-all duration-300 flex flex-col">
+            <div class="img-zoom-wrap aspect-[16/10] bg-gray-100">
+              <img 
+                src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80" 
+                alt="Ремонт квартир под ключ" 
+                loading="lazy"
+                class="w-full h-full object-cover"
+                onerror="this.src='https://placehold.co/800x500/F6F7F8/141518?text=Ремонт+под+ключ'"
+              />
+            </div>
+            <div class="p-6 sm:p-7 flex-1 flex flex-col justify-between">
+              <div>
+                <h3 class="font-display font-bold text-xl text-brand-dark group-hover:text-brand-amber transition-colors">
+                  Ремонт под ключ
+                </h3>
+                <p class="mt-3 text-sm sm:text-base text-gray-600 leading-relaxed">
+                  Полный цикл работ от первичного обсуждения и согласования объёма задач по договору до финальной отделки помещений, готовых к комфортному проживанию.
+                </p>
+              </div>
+              <div class="mt-6 pt-4 border-t border-gray-100">
+                <button type="button" onclick="openLeadModal('Ремонт под ключ')" class="inline-flex items-center gap-2 text-sm font-display font-bold text-brand-dark hover:text-brand-amber transition-colors">
+                  <span>Обсудить задачу</span>
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Услуга 4: Черновая отделка -->
+          <article class="group reveal bg-white rounded-3xl border border-gray-200/80 overflow-hidden shadow-card hover:shadow-soft transition-all duration-300 flex flex-col">
+            <div class="img-zoom-wrap aspect-[16/10] bg-gray-100">
+              <img 
+                src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=900&q=80" 
+                alt="Черновая отделка квартиры" 
+                loading="lazy"
+                class="w-full h-full object-cover"
+                onerror="this.src='https://placehold.co/800x500/F6F7F8/141518?text=Черновая+отделка'"
+              />
+            </div>
+            <div class="p-6 sm:p-7 flex-1 flex flex-col justify-between">
+              <div>
+                <h3 class="font-display font-bold text-xl text-brand-dark group-hover:text-brand-amber transition-colors">
+                  Черновая отделка
+                </h3>
+                <p class="mt-3 text-sm sm:text-base text-gray-600 leading-relaxed">
+                  Подготовка надёжной базы для будущего интерьера: возведение перегородок, штукатурка стен, устройство стяжки пола и разводка инженерных систем.
+                </p>
+              </div>
+              <div class="mt-6 pt-4 border-t border-gray-100">
+                <button type="button" onclick="openLeadModal('Черновая отделка')" class="inline-flex items-center gap-2 text-sm font-display font-bold text-brand-dark hover:text-brand-amber transition-colors">
+                  <span>Обсудить задачу</span>
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Услуга 5: Чистовая отделка -->
+          <article class="group reveal bg-white rounded-3xl border border-gray-200/80 overflow-hidden shadow-card hover:shadow-soft transition-all duration-300 flex flex-col">
+            <div class="img-zoom-wrap aspect-[16/10] bg-gray-100">
+              <img 
+                src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=900&q=80" 
+                alt="Чистовая отделка помещений" 
+                loading="lazy"
+                class="w-full h-full object-cover"
+                onerror="this.src='https://placehold.co/800x500/F6F7F8/141518?text=Чистовая+отделка'"
+              />
+            </div>
+            <div class="p-6 sm:p-7 flex-1 flex flex-col justify-between">
+              <div>
+                <h3 class="font-display font-bold text-xl text-brand-dark group-hover:text-brand-amber transition-colors">
+                  Чистовая отделка
+                </h3>
+                <p class="mt-3 text-sm sm:text-base text-gray-600 leading-relaxed">
+                  Финишное оформление квартиры: шпаклёвка и окрашивание поверхностей, оклейка обоями, укладка плитки, ламината или паркетной доски, установка дверей.
+                </p>
+              </div>
+              <div class="mt-6 pt-4 border-t border-gray-100">
+                <button type="button" onclick="openLeadModal('Чистовая отделка')" class="inline-flex items-center gap-2 text-sm font-display font-bold text-brand-dark hover:text-brand-amber transition-colors">
+                  <span>Обсудить задачу</span>
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Услуга 6: Отдельные ремонтные работы -->
+          <article class="group reveal bg-white rounded-3xl border border-gray-200/80 overflow-hidden shadow-card hover:shadow-soft transition-all duration-300 flex flex-col">
+            <div class="img-zoom-wrap aspect-[16/10] bg-gray-100">
+              <img 
+                src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=900&q=80" 
+                alt="Отдельные ремонтные работы" 
+                loading="lazy"
+                class="w-full h-full object-cover"
+                onerror="this.src='https://placehold.co/800x500/F6F7F8/141518?text=Отдельные+работы'"
+              />
+            </div>
+            <div class="p-6 sm:p-7 flex-1 flex flex-col justify-between">
+              <div>
+                <h3 class="font-display font-bold text-xl text-brand-dark group-hover:text-brand-amber transition-colors">
+                  Отдельные ремонтные работы
+                </h3>
+                <p class="mt-3 text-sm sm:text-base text-gray-600 leading-relaxed">
+                  Ремонт отдельных комнат, кухни или санузла, плиточные, малярные, электромонтажные и сантехнические работы с соблюдением строительных технологий.
+                </p>
+              </div>
+              <div class="mt-6 pt-4 border-t border-gray-100">
+                <button type="button" onclick="openLeadModal('Отдельные ремонтные работы')" class="inline-flex items-center gap-2 text-sm font-display font-bold text-brand-dark hover:text-brand-amber transition-colors">
+                  <span>Обсудить задачу</span>
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. НАШИ РАБОТЫ (ГАЛЕРЕЯ ИНТЕРЬЕРНЫХ РЕШЕНИЙ) ==================== -->
+    <section id="gallery" class="py-20 sm:py-28 bg-brand-surface">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 reveal">
+          <div class="max-w-2xl">
+            <span class="inline-block text-xs font-bold uppercase tracking-widest text-brand-amber mb-3">Эстетика и стандарты</span>
+            <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-brand-dark tracking-tight">
+              Примеры современных интерьерных решений
+            </h2>
+            <p class="mt-4 text-base sm:text-lg text-gray-600 leading-relaxed">
+              Иллюстративная подборка стилей и вариантов современной отделки квартир, на которые можно ориентироваться при обсуждении вашего будущего ремонта.
+            </p>
+          </div>
+          <div class="inline-flex items-center gap-2 text-xs text-gray-500 bg-white px-4 py-2.5 rounded-xl border border-gray-200/80 self-start md:self-auto">
+            <svg class="w-4 h-4 text-brand-amber shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v3m0 0v3m0-3h3m-3 0H7"/>
+            </svg>
+            <span>Нажмите на фото для увеличения</span>
+          </div>
+        </div>
+
+        <!-- Галерея (6 уникальных фотографий, ни одна не повторяет фото из Hero и Услуг) -->
+        <div class="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          
+          <!-- Фото 1 -->
+          <div class="group reveal relative rounded-3xl overflow-hidden bg-gray-200 aspect-[4/3] cursor-pointer shadow-card" onclick="openLightbox(0)">
+            <img 
+              src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1000&q=80" 
+              alt="Современная гостиная в нейтральных тонах" 
+              loading="lazy"
+              class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-brand-dark/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+              <div class="flex items-center justify-between w-full text-white">
+                <span class="font-display font-bold text-base">Гостиная в минималистичном стиле</span>
+                <span class="w-9 h-9 rounded-full bg-brand-yellow text-brand-dark flex items-center justify-center shrink-0">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-1V4m0 0h-4m4 0l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/>
+                  </svg>
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Фото 2 -->
+          <div class="group reveal relative rounded-3xl overflow-hidden bg-gray-200 aspect-[4/3] cursor-pointer shadow-card" onclick="openLightbox(1)">
+            <img 
+              src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=1000&q=80" 
+              alt="Современная кухня с продуманным освещением" 
+              loading="lazy"
+              class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-brand-dark/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+              <div class="flex items-center justify-between w-full text-white">
+                <span class="font-display font-bold text-base">Кухонная зона и освещение</span>
+                <span class="w-9 h-9 rounded-full bg-brand-yellow text-brand-dark flex items-center justify-center shrink-0">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-1V4m0 0h-4m4 0l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/>
+                  </svg>
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Фото 3 -->
+          <div class="group reveal relative rounded-3xl overflow-hidden bg-gray-200 aspect-[4/3] cursor-pointer shadow-card" onclick="openLightbox(2)">
+            <img 
+              src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=1000&q=80" 
+              alt="Отделка ванной комнаты керамогранитом" 
+              loading="lazy"
+              class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-brand-dark/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+              <div class="flex items-center justify-between w-full text-white">
+                <span class="font-display font-bold text-base">Санузел и плиточные работы</span>
+                <span class="w-9 h-9 rounded-full bg-brand-yellow text-brand-dark flex items-center justify-center shrink-0">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-1V4m0 0h-4m4 0l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/>
+                  </svg>
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Фото 4 -->
+          <div class="group reveal relative rounded-3xl overflow-hidden bg-gray-200 aspect-[4/3] cursor-pointer shadow-card" onclick="openLightbox(3)">
+            <img 
+              src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=1000&q=80" 
+              alt="Спальня с аккуратной чистовой отделкой" 
+              loading="lazy"
+              class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-brand-dark/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+              <div class="flex items-center justify-between w-full text-white">
+                <span class="font-display font-bold text-base">Спальня в спокойной гамме</span>
+                <span class="w-9 h-9 rounded-full bg-brand-yellow text-brand-dark flex items-center justify-center shrink-0">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-1V4m0 0h-4m4 0l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/>
+                  </svg>
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Фото 5 -->
+          <div class="group reveal relative rounded-3xl overflow-hidden bg-gray-200 aspect-[4/3] cursor-pointer shadow-card" onclick="openLightbox(4)">
+            <img 
+              src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=80" 
+              alt="Просторная кухня-гостиная после ремонта" 
+              loading="lazy"
+              class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-brand-dark/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+              <div class="flex items-center justify-between w-full text-white">
+                <span class="font-display font-bold text-base">Объединённая кухня-гостиная</span>
+                <span class="w-9 h-9 rounded-full bg-brand-yellow text-brand-dark flex items-center justify-center shrink-0">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-1V4m0 0h-4m4 0l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/>
+                  </svg>
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Фото 6 -->
+          <div class="group reveal relative rounded-3xl overflow-hidden bg-gray-200 aspect-[4/3] cursor-pointer shadow-card" onclick="openLightbox(5)">
+            <img 
+              src="https://images.unsplash.com/photo-1615529328331-f8917597711f?auto=format&fit=crop&w=1000&q=80" 
+              alt="Детали отделки стен и напольного покрытия" 
+              loading="lazy"
+              class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+            />
+            <div class="absolute inset-0 bg-gradient-to-t from-brand-dark/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-6">
+              <div class="flex items-center justify-between w-full text-white">
+                <span class="font-display font-bold text-base">Геометрия стен и чистовая отделка</span>
+                <span class="w-9 h-9 rounded-full bg-brand-yellow text-brand-dark flex items-center justify-center shrink-0">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 8V4m0 0h4M4 4l5 5m11-1V4m0 0h-4m4 0l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/>
+                  </svg>
+                </span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. О КОМПАНИИ (ЛИЧНОЕ ОБРАЩЕНИЕ СТЕПАНА) ==================== -->
+    <section id="about" class="py-20 sm:py-28 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-brand-dark rounded-[2rem] overflow-hidden shadow-soft reveal">
+          <div class="grid grid-cols-1 lg:grid-cols-12">
+            
+            <!-- Левая часть: Тематическое архитектурно-строительное фото -->
+            <div class="lg:col-span-5 relative min-h-[300px] sm:min-h-[380px] lg:min-h-full bg-brand-graphite">
+              <img 
+                src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1000&q=80" 
+                alt="Организация ремонтных работ и контроль качества" 
+                loading="lazy"
+                class="w-full h-full object-cover opacity-90"
+                onerror="this.src='https://placehold.co/800x900/1E2025/FACC15?text=СтройШмель'"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-brand-dark via-brand-dark/20 to-transparent lg:bg-gradient-to-r lg:from-transparent lg:to-brand-dark/40"></div>
+            </div>
+
+            <!-- Правая часть: Обращение руководителя -->
+            <div class="lg:col-span-7 p-8 sm:p-12 lg:p-16 flex flex-col justify-center text-white relative">
+              <!-- Декоративная геометричная сота в углу -->
+              <svg class="w-24 h-24 text-brand-yellow/10 absolute top-8 right-8 hidden sm:block" viewBox="0 0 28 28" fill="none">
+                <path d="M14 2.5L24 8.2735V19.7265L14 25.5L4 19.7265V8.2735L14 2.5Z" stroke="currentColor" stroke-width="1.5"/>
+              </svg>
+
+              <span class="inline-block text-xs font-bold uppercase tracking-widest text-brand-yellow mb-4">
+                О компании • Слово руководителя
+              </span>
+
+              <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-white tracking-tight mb-6">
+                «Меня зовут Степан.»
+              </h2>
+
+              <div class="space-y-5 text-base sm:text-xl text-gray-200 leading-relaxed font-normal">
+                <p>
+                  Уже более 10 лет я занимаюсь ремонтами квартир и собрал команду мастеров, которым доверяю.
+                </p>
+                <p>
+                  Именно поэтому мы работаем официально, заключаем договор и не обещаем того, чего не сможем выполнить.
+                </p>
+                <p class="font-display font-bold text-brand-yellow text-lg sm:text-2xl pt-1">
+                  Добро пожаловать в СтройШмель.
+                </p>
+              </div>
+
+              <!-- Подпись руководителя -->
+              <div class="mt-9 pt-7 border-t border-white/10 flex flex-wrap items-center justify-between gap-4">
+                <div class="flex items-center gap-4">
+                  <div class="w-12 h-12 rounded-2xl bg-brand-yellow text-brand-dark font-display font-extrabold text-lg flex items-center justify-center shrink-0">
+                    С
+                  </div>
+                  <div>
+                    <div class="font-display font-bold text-base text-white">Степан</div>
+                    <div class="text-sm text-gray-400">Руководитель компании «СтройШмель»</div>
+                  </div>
+                </div>
+
+                <button type="button" onclick="openLeadModal('Консультация по ремонту')" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-white/10 hover:bg-brand-yellow text-white hover:text-brand-dark font-display font-bold text-sm transition-all duration-200">
+                  <span>Задать вопрос</span>
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
+                  </svg>
+                </button>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. ПОЧЕМУ ВЫБИРАЮТ НАС ==================== -->
+    <section id="advantages" class="py-20 sm:py-28 bg-brand-surface">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="max-w-2xl reveal">
+          <span class="inline-block text-xs font-bold uppercase tracking-widest text-brand-amber mb-3">Принципы работы</span>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-brand-dark tracking-tight">
+            Почему выбирают нас
+          </h2>
+          <p class="mt-4 text-base sm:text-lg text-gray-600 leading-relaxed">
+            Строим работу на прозрачных договорённостях и реальном опыте в ремонте жилых помещений.
+          </p>
+        </div>
+
+        <!-- 5 карточек преимуществ (строго по списку из ТЗ) -->
+        <div class="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-6">
+          
+          <!-- Пункт 1 -->
+          <div class="lg:col-span-2 reveal bg-white p-7 sm:p-8 rounded-3xl border border-gray-200/80 shadow-card">
+            <div class="w-12 h-12 rounded-2xl bg-brand-yellow/20 text-brand-amber flex items-center justify-center mb-6">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+              </svg>
+            </div>
+            <h3 class="font-display font-bold text-xl text-brand-dark">
+              Более 10 лет опыта в ремонте квартир
+            </h3>
+            <p class="mt-3 text-sm sm:text-base text-gray-600 leading-relaxed">
+              Практическое знание особенностей современных и типовых квартир, материалов и технологий отделки.
+            </p>
+          </div>
+
+          <!-- Пункт 2 -->
+          <div class="lg:col-span-2 reveal bg-white p-7 sm:p-8 rounded-3xl border border-gray-200/80 shadow-card">
+            <div class="w-12 h-12 rounded-2xl bg-brand-yellow/20 text-brand-amber flex items-center justify-center mb-6">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/>
+              </svg>
+            </div>
+            <h3 class="font-display font-bold text-xl text-brand-dark">
+              Проверенная команда мастеров
+            </h3>
+            <p class="mt-3 text-sm sm:text-base text-gray-600 leading-relaxed">
+              Сформированный коллектив специалистов, с которыми мы работаем на постоянной основе и в качестве которых уверены.
+            </p>
+          </div>
+
+          <!-- Пункт 3 -->
+          <div class="lg:col-span-2 reveal bg-white p-7 sm:p-8 rounded-3xl border border-gray-200/80 shadow-card">
+            <div class="w-12 h-12 rounded-2xl bg-brand-yellow/20 text-brand-amber flex items-center justify-center mb-6">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/>
+              </svg>
+            </div>
+            <h3 class="font-display font-bold text-xl text-brand-dark">
+              Официальное сотрудничество
+            </h3>
+            <p class="mt-3 text-sm sm:text-base text-gray-600 leading-relaxed">
+              Открытая работа от имени компании с понятным порядком взаимодействия на каждом этапе ремонта.
+            </p>
+          </div>
+
+          <!-- Пункт 4 -->
+          <div class="lg:col-span-3 reveal bg-white p-7 sm:p-8 rounded-3xl border border-gray-200/80 shadow-card">
+            <div class="w-12 h-12 rounded-2xl bg-brand-yellow/20 text-brand-amber flex items-center justify-center mb-6">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+              </svg>
+            </div>
+            <h3 class="font-display font-bold text-xl text-brand-dark">
+              Заключение договора
+            </h3>
+            <p class="mt-3 text-sm sm:text-base text-gray-600 leading-relaxed">
+              Фиксируем согласованный объём работ и условия сотрудничества официально до начала ремонта.
+            </p>
+          </div>
+
+          <!-- Пункт 5 -->
+          <div class="lg:col-span-3 reveal bg-white p-7 sm:p-8 rounded-3xl border border-gray-200/80 shadow-card">
+            <div class="w-12 h-12 rounded-2xl bg-brand-yellow/20 text-brand-amber flex items-center justify-center mb-6">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/>
+              </svg>
+            </div>
+            <h3 class="font-display font-bold text-xl text-brand-dark">
+              Реалистичные обещания и ответственный подход
+            </h3>
+            <p class="mt-3 text-sm sm:text-base text-gray-600 leading-relaxed">
+              Честно оцениваем задачи и объём работ на старте, не обещая того, чего не сможем выполнить.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. КАК МЫ РАБОТАЕМ ==================== -->
+    <section id="process" class="py-20 sm:py-28 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="max-w-2xl reveal">
+          <span class="inline-block text-xs font-bold uppercase tracking-widest text-brand-amber mb-3">Понятный порядок</span>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-brand-dark tracking-tight">
+            Как мы работаем
+          </h2>
+          <p class="mt-4 text-base sm:text-lg text-gray-600 leading-relaxed">
+            Последовательный процесс от первого разговора до завершения ремонта вашей квартиры.
+          </p>
+        </div>
+
+        <!-- 5 последовательных этапов -->
+        <div class="mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
+          
+          <!-- Этап 1 -->
+          <div class="reveal relative bg-brand-surface p-7 rounded-3xl border border-gray-200/70 flex flex-col justify-between">
+            <div>
+              <div class="w-11 h-11 rounded-2xl bg-brand-dark text-brand-yellow font-display font-extrabold text-base flex items-center justify-center mb-6">
+                01
+              </div>
+              <h3 class="font-display font-bold text-lg text-brand-dark leading-snug">
+                Знакомство и обсуждение задачи
+              </h3>
+              <p class="mt-3 text-sm text-gray-600 leading-relaxed">
+                Вы связываетесь с нами по телефону или через форму на сайте, рассказываете о квартире и ваших пожеланиях.
+              </p>
+            </div>
+          </div>
+
+          <!-- Этап 2 -->
+          <div class="reveal relative bg-brand-surface p-7 rounded-3xl border border-gray-200/70 flex flex-col justify-between">
+            <div>
+              <div class="w-11 h-11 rounded-2xl bg-brand-dark text-brand-yellow font-display font-extrabold text-base flex items-center justify-center mb-6">
+                02
+              </div>
+              <h3 class="font-display font-bold text-lg text-brand-dark leading-snug">
+                Обсуждение объёма работ
+              </h3>
+              <p class="mt-3 text-sm text-gray-600 leading-relaxed">
+                Детально определяем перечень необходимых черновых, чистовых или отдельных ремонтных работ.
+              </p>
+            </div>
+          </div>
+
+          <!-- Этап 3 -->
+          <div class="reveal relative bg-brand-surface p-7 rounded-3xl border border-gray-200/70 flex flex-col justify-between">
+            <div>
+              <div class="w-11 h-11 rounded-2xl bg-brand-dark text-brand-yellow font-display font-extrabold text-base flex items-center justify-center mb-6">
+                03
+              </div>
+              <h3 class="font-display font-bold text-lg text-brand-dark leading-snug">
+                Согласование условий и заключение договора
+              </h3>
+              <p class="mt-3 text-sm text-gray-600 leading-relaxed">
+                Фиксируем все договорённости в официальном договоре перед стартом работ на объекте.
+              </p>
+            </div>
+          </div>
+
+          <!-- Этап 4 -->
+          <div class="reveal relative bg-brand-surface p-7 rounded-3xl border border-gray-200/70 flex flex-col justify-between">
+            <div>
+              <div class="w-11 h-11 rounded-2xl bg-brand-dark text-brand-yellow font-display font-extrabold text-base flex items-center justify-center mb-6">
+                04
+              </div>
+              <h3 class="font-display font-bold text-lg text-brand-dark leading-snug">
+                Выполнение ремонтных работ
+              </h3>
+              <p class="mt-3 text-sm text-gray-600 leading-relaxed">
+                Команда проверенных мастеров поэтапно выполняет ремонт в соответствии с согласованным объёмом.
+              </p>
+            </div>
+          </div>
+
+          <!-- Этап 5 -->
+          <div class="reveal relative bg-brand-dark p-7 rounded-3xl text-white flex flex-col justify-between sm:col-span-2 lg:col-span-1">
+            <div>
+              <div class="w-11 h-11 rounded-2xl bg-brand-yellow text-brand-dark font-display font-extrabold text-base flex items-center justify-center mb-6">
+                05
+              </div>
+              <h3 class="font-display font-bold text-lg text-white leading-snug">
+                Завершение проекта
+              </h3>
+              <p class="mt-3 text-sm text-gray-300 leading-relaxed">
+                Проверка выполненных работ и передача обновлённой квартиры заказчику.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 7. КОНТАКТЫ И ЯНДЕКС КАРТЫ ==================== -->
+    <section id="contacts" class="py-20 sm:py-28 bg-brand-surface">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-stretch">
+          
+          <!-- Левая карточка: Контактная информация -->
+          <div class="lg:col-span-5 reveal bg-white p-8 sm:p-10 rounded-3xl border border-gray-200/80 shadow-card flex flex-col justify-between">
+            <div>
+              <span class="inline-block text-xs font-bold uppercase tracking-widest text-brand-amber mb-3">Контакты</span>
+              <h2 class="font-display font-extrabold text-3xl text-brand-dark tracking-tight">
+                СтройШмель
+              </h2>
+              <p class="mt-2 text-sm text-gray-500">Шмель Строй — ремонт квартир в Иркутске</p>
+
+              <div class="mt-8 space-y-6">
+                <!-- Адрес -->
+                <div class="flex items-start gap-4">
+                  <div class="w-11 h-11 rounded-2xl bg-brand-surface text-brand-dark flex items-center justify-center shrink-0">
+                    <svg class="w-5 h-5 text-brand-amber" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                    </svg>
+                  </div>
+                  <div>
+                    <div class="text-xs font-medium text-gray-500 uppercase tracking-wider">Адрес</div>
+                    <div class="font-display font-bold text-base sm:text-lg text-brand-dark mt-0.5">
+                      г. Иркутск, Челябинская ул., 29/4
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Телефон -->
+                <div class="flex items-start gap-4">
+                  <div class="w-11 h-11 rounded-2xl bg-brand-surface text-brand-dark flex items-center justify-center shrink-0">
+                    <svg class="w-5 h-5 text-brand-amber" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                    </svg>
+                  </div>
+                  <div>
+                    <div class="text-xs font-medium text-gray-500 uppercase tracking-wider">Телефон</div>
+                    <a href="tel:+79025607840" class="font-display font-extrabold text-xl text-brand-dark hover:text-brand-amber transition-colors mt-0.5 block">
+                      +7 (902) 560-78-40
+                    </a>
+                  </div>
+                </div>
+
+                <!-- График работы -->
+                <div class="flex items-start gap-4">
+                  <div class="w-11 h-11 rounded-2xl bg-brand-surface text-brand-dark flex items-center justify-center shrink-0">
+                    <svg class="w-5 h-5 text-brand-amber" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                    </svg>
+                  </div>
+                  <div>
+                    <div class="text-xs font-medium text-gray-500 uppercase tracking-wider">График работы</div>
+                    <div class="font-display font-bold text-base sm:text-lg text-brand-dark mt-0.5">
+                      Ежедневно с 9:00 до 19:00
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Кнопки действий -->
+            <div class="mt-9 pt-7 border-t border-gray-100 flex flex-col sm:flex-row lg:flex-col gap-3">
+              <a href="tel:+79025607840" class="inline-flex items-center justify-center gap-2.5 px-6 py-4 rounded-2xl bg-brand-yellow hover:bg-brand-honey text-brand-dark font-display font-bold text-base transition-all duration-200 shadow-xs">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                </svg>
+                <span>Позвонить</span>
+              </a>
+
+              <a href="https://yandex.ru/maps/org/shmel_stroy/212721750143?si=6wnk5zzev1xaf4000pt8frdkx8" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2.5 px-6 py-4 rounded-2xl bg-brand-dark hover:bg-brand-graphite text-white font-display font-bold text-base transition-all duration-200">
+                <svg class="w-5 h-5 text-brand-yellow" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/>
+                </svg>
+                <span>Открыть на Яндекс Картах</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Правая часть: Интерактивная карта Яндекс Карт -->
+          <div class="lg:col-span-7 reveal rounded-3xl overflow-hidden border border-gray-200/80 shadow-card bg-white min-h-[380px] sm:min-h-[460px] relative">
+            <iframe 
+              src="https://yandex.ru/map-widget/v1/?ll=104.341835%2C52.275645&mode=search&oid=212721750143&ol=biz&z=16" 
+              title="СтройШмель (Шмель Строй) на Яндекс Картах — г. Иркутск, Челябинская ул., 29/4"
+              class="w-full h-full min-h-[380px] sm:min-h-[460px] border-0"
+              loading="lazy"
+              allowfullscreen="true"
+            ></iframe>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 8. ФИНАЛЬНЫЙ БЛОК С ПРИЗЫВОМ К ДЕЙСТВИЮ ==================== -->
+    <section id="cta-section" class="py-20 sm:py-28 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="reveal relative overflow-hidden rounded-[2rem] bg-brand-dark px-6 py-12 sm:px-12 sm:py-16 lg:px-16 lg:py-20 text-white shadow-soft">
+          
+          <!-- Деликатныe акценты -->
+          <div class="absolute -top-24 -right-24 w-72 h-72 rounded-full bg-brand-yellow/10 blur-3xl pointer-events-none"></div>
+          <div class="absolute -bottom-24 -left-24 w-72 h-72 rounded-full bg-brand-amber/10 blur-3xl pointer-events-none"></div>
+
+          <div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+            
+            <!-- Текст призыва -->
+            <div class="lg:col-span-6 space-y-5">
+              <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 text-brand-yellow text-xs font-bold uppercase tracking-wider">
+                Обсуждение проекта
+              </span>
+              <h2 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-[42px] text-white tracking-tight leading-tight">
+                Планируете ремонт? Давайте обсудим!
+              </h2>
+              <p class="text-base sm:text-lg text-gray-300 leading-relaxed">
+                Расскажите о своей задаче, и мы обсудим, чем можем вам помочь.
+              </p>
+
+              <div class="pt-3 flex flex-col sm:flex-row sm:items-center gap-4">
+                <button type="button" onclick="openLeadModal('Обсуждение ремонта')" class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-2xl bg-brand-yellow hover:bg-brand-honey text-brand-dark font-display font-bold text-base transition-all duration-200 shadow-sm">
+                  <span>Связаться с нами</span>
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                  </svg>
+                </button>
+                <a href="tel:+79025607840" class="inline-flex items-center justify-center sm:justify-start gap-2 text-sm font-semibold text-gray-300 hover:text-brand-yellow transition-colors py-2">
+                  <span>Или позвоните:</span>
+                  <span class="font-display font-bold text-white text-base">+7 (902) 560-78-40</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- Встроенная компактная форма заявки для высокой конверсии -->
+            <div class="lg:col-span-6">
+              <form id="inline-lead-form" class="bg-brand-graphite/90 border border-white/10 p-6 sm:p-8 rounded-3xl space-y-4" novalidate>
+                <div class="font-display font-bold text-lg text-white mb-1">
+                  Оставьте контакты для связи
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label for="inline-name" class="block text-xs font-medium text-gray-400 mb-1.5">Ваше имя</label>
+                    <input type="text" id="inline-name" name="name" placeholder="Например, Алексей" class="w-full px-4 py-3 rounded-xl bg-brand-dark border border-white/15 text-white placeholder-gray-500 text-sm focus:outline-none focus:border-brand-yellow transition-colors" />
+                  </div>
+                  <div>
+                    <label for="inline-phone" class="block text-xs font-medium text-gray-400 mb-1.5">Телефон *</label>
+                    <input type="tel" id="inline-phone" name="phone" required placeholder="+7 (___) ___-__-__" class="phone-mask w-full px-4 py-3 rounded-xl bg-brand-dark border border-white/15 text-white placeholder-gray-500 text-sm focus:outline-none focus:border-brand-yellow transition-colors" />
+                  </div>
+                </div>
+                <div>
+                  <label for="inline-task" class="block text-xs font-medium text-gray-400 mb-1.5">Кратко о задаче</label>
+                  <textarea id="inline-task" name="task" rows="2" placeholder="Например: капитальный ремонт двухкомнатной квартиры" class="w-full px-4 py-3 rounded-xl bg-brand-dark border border-white/15 text-white placeholder-gray-500 text-sm focus:outline-none focus:border-brand-yellow transition-colors resize-none"></textarea>
+                </div>
+                <div id="inline-form-error" class="hidden text-xs text-red-400 font-medium">
+                  Пожалуйста, укажите корректный номер телефона для связи.
+                </div>
+                <button type="submit" class="w-full py-3.5 px-6 rounded-xl bg-brand-yellow hover:bg-brand-honey text-brand-dark font-display font-bold text-sm sm:text-base transition-all duration-200">
+                  Отправить заявку
+                </button>
+                <p class="text-[11px] text-gray-400 text-center">
+                  Отправляя заявку, вы соглашаетесь на обработку контактных данных для обратной связи.
+                </p>
+              </form>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== ФУТЕР (FOOTER) ==================== -->
+  <footer class="bg-brand-dark text-gray-400 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 pb-10 border-b border-white/10">
+        
+        <!-- Бренд -->
+        <div class="lg:col-span-4 space-y-4">
+          <a href="#" class="inline-flex items-center gap-3">
+            <div class="w-9 h-9 rounded-xl bg-brand-graphite border border-white/10 flex items-center justify-center">
+              <svg class="w-5 h-5 text-brand-yellow" viewBox="0 0 28 28" fill="none">
+                <path d="M14 2.5L24 8.2735V19.7265L14 25.5L4 19.7265V8.2735L14 2.5Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+                <path d="M14 9.5L18.5 12.1V17.3L14 19.9L9.5 17.3V12.1L14 9.5Z" fill="currentColor"/>
+              </svg>
+            </div>
+            <span class="font-display font-extrabold text-xl text-white">
+              Строй<span class="text-brand-yellow">Шмель</span>
+            </span>
+          </a>
+          <p class="text-sm text-gray-400 leading-relaxed max-w-xs">
+            Строительная компания в Иркутске. Ремонт квартир с опытом более 10 лет и официальной работой по договору.
+          </p>
+        </div>
+
+        <!-- Навигация -->
+        <div class="lg:col-span-4">
+          <h3 class="font-display font-bold text-sm uppercase tracking-wider text-white mb-4">Разделы сайта</h3>
+          <ul class="grid grid-cols-2 gap-2.5 text-sm">
+            <li><a href="#services" class="hover:text-brand-yellow transition-colors">Услуги</a></li>
+            <li><a href="#gallery" class="hover:text-brand-yellow transition-colors">Примеры интерьеров</a></li>
+            <li><a href="#about" class="hover:text-brand-yellow transition-colors">О компании</a></li>
+            <li><a href="#advantages" class="hover:text-brand-yellow transition-colors">Преимущества</a></li>
+            <li><a href="#process" class="hover:text-brand-yellow transition-colors">Этапы работы</a></li>
+            <li><a href="#contacts" class="hover:text-brand-yellow transition-colors">Контакты</a></li>
+          </ul>
+        </div>
+
+        <!-- Контакты -->
+        <div class="lg:col-span-4 space-y-3 text-sm">
+          <h3 class="font-display font-bold text-sm uppercase tracking-wider text-white mb-4">Контакты</h3>
+          <p class="text-gray-300">г. Иркутск, Челябинская ул., 29/4</p>
+          <p>
+            <a href="tel:+79025607840" class="font-display font-bold text-lg text-white hover:text-brand-yellow transition-colors">
+              +7 (902) 560-78-40
+            </a>
+          </p>
+          <p class="text-gray-400">Ежедневно с 9:00 до 19:00</p>
+          <div class="pt-1">
+            <a href="https://yandex.ru/maps/org/shmel_stroy/212721750143?si=6wnk5zzev1xaf4000pt8frdkx8" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 text-brand-yellow hover:underline font-medium">
+              <span>Открыть на Яндекс Картах</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-gray-500">
+        <p>© СтройШмель (Шмель Строй), Иркутск. Все права защищены.</p>
+        <p>Изображения в галерее носят иллюстративный характер.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== ФИКСИРОВАННАЯ МОБИЛЬНАЯ ПАНЕЛЬ СВЯЗИ ==================== -->
+  <div class="fixed bottom-0 left-0 right-0 z-40 lg:hidden bg-white/95 backdrop-blur-md border-t border-gray-200 px-4 py-2.5 shadow-[0_-4px_20px_rgba(0,0,0,0.06)]">
+    <div class="grid grid-cols-2 gap-2.5 max-w-md mx-auto">
+      <a href="tel:+79025607840" class="inline-flex items-center justify-center gap-2 py-3 px-3 rounded-xl bg-brand-dark text-white font-display font-bold text-xs sm:text-sm active:scale-[0.98] transition-transform">
+        <svg class="w-4 h-4 text-brand-yellow shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+        </svg>
+        <span>Позвонить</span>
+      </a>
+      <button type="button" onclick="openLeadModal('Обсуждение ремонта')" class="inline-flex items-center justify-center gap-2 py-3 px-3 rounded-xl bg-brand-yellow text-brand-dark font-display font-bold text-xs sm:text-sm active:scale-[0.98] transition-transform">
+        <span>Обсудить ремонт</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- ==================== МОДАЛЬНОЕ ОКНО ЗАЯВКИ ==================== -->
+  <div id="lead-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-brand-dark/70 backdrop-blur-xs" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-8 shadow-2xl relative transform transition-all" onclick="event.stopPropagation()">
+      
+      <button type="button" onclick="closeLeadModal()" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-gray-100 hover:bg-gray-200 text-gray-600 flex items-center justify-center transition-colors" aria-label="Закрыть окно">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+        </svg>
+      </button>
+
+      <!-- Состояние формы -->
+      <div id="modal-form-container">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-yellow/25 text-brand-dark text-xs font-bold mb-3">
+          <span>СтройШмель • Иркутск</span>
+        </div>
+        <h3 id="modal-title" class="font-display font-extrabold text-2xl text-brand-dark">
+          Обсудить ремонт
+        </h3>
+        <p class="mt-2 text-sm text-gray-600 leading-relaxed">
+          Оставьте ваш номер телефона, и мы свяжемся с вами в рабочее время (ежедневно с 9:00 до 19:00).
+        </p>
+
+        <form id="modal-lead-form" class="mt-6 space-y-4" novalidate>
+          <div>
+            <label for="modal-name" class="block text-xs font-semibold text-gray-700 mb-1.5">Ваше имя</label>
+            <input type="text" id="modal-name" name="name" placeholder="Как к вам обращаться" class="w-full px-4 py-3 rounded-xl bg-brand-surface border border-gray-200 text-brand-dark text-sm focus:outline-none focus:border-brand-amber focus:bg-white transition-colors" />
+          </div>
+
+          <div>
+            <label for="modal-phone" class="block text-xs font-semibold text-gray-700 mb-1.5">Телефон *</label>
+            <input type="tel" id="modal-phone" name="phone" required placeholder="+7 (___) ___-__-__" class="phone-mask w-full px-4 py-3 rounded-xl bg-brand-surface border border-gray-200 text-brand-dark text-sm focus:outline-none focus:border-brand-amber focus:bg-white transition-colors" />
+          </div>
+
+          <div>
+            <label for="modal-service" class="block text-xs font-semibold text-gray-700 mb-1.5">Интересующее направление</label>
+            <select id="modal-service" name="service" class="w-full px-4 py-3 rounded-xl bg-brand-surface border border-gray-200 text-brand-dark text-sm focus:outline-none focus:border-brand-amber focus:bg-white transition-colors">
+              <option value="Обсуждение ремонта">Обсуждение ремонта</option>
+              <option value="Косметический ремонт квартир">Косметический ремонт квартир</option>
+              <option value="Капитальный ремонт">Капитальный ремонт</option>
+              <option value="Ремонт под ключ">Ремонт под ключ</option>
+              <option value="Черновая отделка">Черновая отделка</option>
+              <option value="Чистовая отделка">Чистовая отделка</option>
+              <option value="Отдельные ремонтные работы">Отдельные ремонтные работы</option>
+              <option value="Консультация по ремонту">Консультация по ремонту</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="modal-comment" class="block text-xs font-semibold text-gray-700 mb-1.5">Комментарий (необязательно)</label>
+            <textarea id="modal-comment" name="comment" rows="2" placeholder="Расскажите кратко о вашей задаче" class="w-full px-4 py-3 rounded-xl bg-brand-surface border border-gray-200 text-brand-dark text-sm focus:outline-none focus:border-brand-amber focus:bg-white transition-colors resize-none"></textarea>
+          </div>
+
+          <div id="modal-form-error" class="hidden text-xs text-red-600 font-medium">
+            Пожалуйста, введите корректный номер телефона.
+          </div>
+
+          <button type="submit" class="w-full py-3.5 px-6 rounded-xl bg-brand-yellow hover:bg-brand-honey text-brand-dark font-display font-bold text-base transition-all duration-200 shadow-xs">
+            Отправить заявку
+          </button>
+
+          <div class="text-center pt-1">
+            <a href="tel:+79025607840" class="text-xs font-medium text-gray-500 hover:text-brand-dark transition-colors">
+              Или позвоните нам напрямую: <strong class="text-brand-dark">+7 (902) 560-78-40</strong>
+            </a>
+          </div>
+        </form>
+      </div>
+
+      <!-- Состояние успешной отправки -->
+      <div id="modal-success-container" class="hidden text-center py-6 space-y-4">
+        <div class="w-16 h-16 rounded-2xl bg-brand-yellow/25 text-brand-amber flex items-center justify-center mx-auto">
+          <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/>
+          </svg>
+        </div>
+        <h3 class="font-display font-extrabold text-2xl text-brand-dark">
+          Заявка принята!
+        </h3>
+        <p class="text-sm text-gray-600 leading-relaxed">
+          Спасибо за обращение в компанию <strong class="text-brand-dark">«СтройШмель»</strong>. Мы свяжемся с вами в ближайшее рабочее время (ежедневно с 9:00 до 19:00).
+        </p>
+        <div class="pt-3 flex flex-col gap-2.5">
+          <button type="button" onclick="closeLeadModal()" class="w-full py-3.5 px-6 rounded-xl bg-brand-dark text-white font-display font-bold text-sm hover:bg-brand-graphite transition-colors">
+            Вернуться на сайт
+          </button>
+          <a href="tel:+79025607840" class="text-xs font-semibold text-brand-amber hover:underline py-1">
+            Срочный вопрос? Позвонить: +7 (902) 560-78-40
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ==================== ЛАЙТБОКС ДЛЯ ГАЛЕРЕИ ==================== -->
+  <div id="lightbox-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-brand-dark/95 backdrop-blur-md p-4 sm:p-8" role="dialog" aria-modal="true" aria-label="Просмотр фотографии">
+    <!-- Кнопка закрытия -->
+    <button type="button" onclick="closeLightbox()" class="absolute top-4 right-4 sm:top-6 sm:right-6 z-20 w-11 h-11 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition-colors" aria-label="Закрыть просмотр">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+      </svg>
+    </button>
+
+    <!-- Кнопка назад -->
+    <button type="button" onclick="changeLightbox(-1)" class="absolute left-3 sm:left-6 top-1/2 -translate-y-1/2 z-20 w-11 h-11 rounded-full bg-white/10 hover:bg-brand-yellow text-white hover:text-brand-dark flex items-center justify-center transition-colors" aria-label="Предыдущее фото">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
+      </svg>
+    </button>
+
+    <!-- Изображение и подпись -->
+    <div class="max-w-5xl w-full flex flex-col items-center" onclick="event.stopPropagation()">
+      <img id="lightbox-img" src="" alt="" class="max-h-[75vh] w-auto rounded-2xl shadow-2xl object-contain" />
+      <div class="mt-4 flex flex-col sm:flex-row items-center justify-between w-full max-w-3xl text-white gap-2 px-2">
+        <p id="lightbox-caption" class="font-display font-bold text-base sm:text-lg text-center sm:text-left"></p>
+        <span id="lightbox-counter" class="text-xs text-gray-400"></span>
+      </div>
+    </div>
+
+    <!-- Кнопка вперёд -->
+    <button type="button" onclick="changeLightbox(1)" class="absolute right-3 sm:right-6 top-1/2 -translate-y-1/2 z-20 w-11 h-11 rounded-full bg-white/10 hover:bg-brand-yellow text-white hover:text-brand-dark flex items-center justify-center transition-colors" aria-label="Следующее фото">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+      </svg>
+    </button>
+  </div>
+
+  <!-- ==================== СКРИПТЫ ИНТЕРАКТИВНОСТИ ==================== -->
+  <script>
+    // 1. Мобильное меню
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const menuIconOpen = document.getElementById('menu-icon-open');
+    const menuIconClose = document.getElementById('menu-icon-close');
+
+    function toggleMobileMenu() {
+      const isHidden = mobileMenu.classList.contains('hidden');
+      if (isHidden) {
+        mobileMenu.classList.remove('hidden');
+        menuIconOpen.classList.add('hidden');
+        menuIconClose.classList.remove('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', 'true');
+      } else {
+        closeMobileMenu();
+      }
+    }
+
+    function closeMobileMenu() {
+      mobileMenu.classList.add('hidden');
+      menuIconOpen.classList.remove('hidden');
+      menuIconClose.classList.add('hidden');
+      mobileMenuBtn.setAttribute('aria-expanded', 'false');
+    }
+
+    mobileMenuBtn.addEventListener('click', toggleMobileMenu);
+    document.querySelectorAll('.mobile-nav-link').forEach(link => {
+      link.addEventListener('click', closeMobileMenu);
+    });
+
+    // 2. Анимация появления блоков при прокрутке (IntersectionObserver)
+    const revealElements = document.querySelectorAll('.reveal');
+    const revealObserver = new IntersectionObserver((entries, observer) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, {
+      threshold: 0.1,
+      rootMargin: '0px 0px -40px 0px'
+    });
+
+    revealElements.forEach(el => revealObserver.observe(el));
+
+    // 3. Модальное окно заявки
+    const leadModal = document.getElementById('lead-modal');
+    const modalFormContainer = document.getElementById('modal-form-container');
+    const modalSuccessContainer = document.getElementById('modal-success-container');
+    const modalServiceSelect = document.getElementById('modal-service');
+    const modalFormError = document.getElementById('modal-form-error');
+
+    function openLeadModal(serviceName) {
+      // Сбрасываем состояние на форму
+      modalFormContainer.classList.remove('hidden');
+      modalSuccessContainer.classList.add('hidden');
+      modalFormError.classList.add('hidden');
+
+      if (serviceName && modalServiceSelect) {
+        const options = Array.from(modalServiceSelect.options);
+        const match = options.find(opt => opt.value === serviceName);
+        if (match) {
+          modalServiceSelect.value = serviceName;
+        }
+      }
+
+      leadModal.classList.remove('hidden');
+      leadModal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeLeadModal() {
+      leadModal.classList.add('hidden');
+      leadModal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    leadModal.addEventListener('click', closeLeadModal);
+
+    // 4. Аккуратная маска для телефона (+7 (9XX) XXX-XX-XX)
+    function formatPhoneNumber(value) {
+      let digits = value.replace(/\D/g, '');
+      if (!digits) return '';
+      if (digits[0] === '8' || digits[0] === '7') {
+        digits = '7' + digits.slice(1);
+      } else {
+        digits = '7' + digits;
+      }
+      digits = digits.slice(0, 11);
+
+      let formatted = '+7';
+      if (digits.length > 1) {
+        formatted += ' (' + digits.slice(1, 4);
+      }
+      if (digits.length >= 5) {
+        formatted += ') ' + digits.slice(4, 7);
+      }
+      if (digits.length >= 8) {
+        formatted += '-' + digits.slice(7, 9);
+      }
+      if (digits.length >= 10) {
+        formatted += '-' + digits.slice(9, 11);
+      }
+      return formatted;
+    }
+
+    document.querySelectorAll('.phone-mask').forEach(input => {
+      input.addEventListener('input', (e) => {
+        e.target.value = formatPhoneNumber(e.target.value);
+      });
+    });
+
+    // Валидация и отправка форм
+    function isPhoneValid(phoneValue) {
+      const digits = phoneValue.replace(/\D/g, '');
+      return digits.length === 11;
+    }
+
+    const modalLeadForm = document.getElementById('modal-lead-form');
+    modalLeadForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const phoneInput = document.getElementById('modal-phone');
+      if (!isPhoneValid(phoneInput.value)) {
+        modalFormError.classList.remove('hidden');
+        phoneInput.focus();
+        return;
+      }
+      modalFormError.classList.add('hidden');
+      modalFormContainer.classList.add('hidden');
+      modalSuccessContainer.classList.remove('hidden');
+      modalLeadForm.reset();
+    });
+
+    const inlineLeadForm = document.getElementById('inline-lead-form');
+    const inlineFormError = document.getElementById('inline-form-error');
+    inlineLeadForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const phoneInput = document.getElementById('inline-phone');
+      if (!isPhoneValid(phoneInput.value)) {
+        inlineFormError.classList.remove('hidden');
+        phoneInput.focus();
+        return;
+      }
+      inlineFormError.classList.add('hidden');
+      inlineLeadForm.reset();
+      // Открываем красивое подтверждение
+      leadModal.classList.remove('hidden');
+      leadModal.classList.add('flex');
+      modalFormContainer.classList.add('hidden');
+      modalSuccessContainer.classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    });
+
+    // 5. Интерактивный лайтбокс для галереи
+    const galleryItems = [
+      {
+        src: 'https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1600&q=85',
+        caption: 'Гостиная в минималистичном стиле (иллюстративный пример)'
+      },
+      {
+        src: 'https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=1600&q=85',
+        caption: 'Кухонная зона и освещение (иллюстративный пример)'
+      },
+      {
+        src: 'https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=1600&q=85',
+        caption: 'Санузел и плиточные работы (иллюстративный пример)'
+      },
+      {
+        src: 'https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=1600&q=85',
+        caption: 'Спальня в спокойной гамме (иллюстративный пример)'
+      },
+      {
+        src: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1600&q=85',
+        caption: 'Объединённая кухня-гостиная (иллюстративный пример)'
+      },
+      {
+        src: 'https://images.unsplash.com/photo-1615529328331-f8917597711f?auto=format&fit=crop&w=1600&q=85',
+        caption: 'Геометрия стен и чистовая отделка (иллюстративный пример)'
+      }
+    ];
+
+    let currentLightboxIndex = 0;
+    const lightboxModal = document.getElementById('lightbox-modal');
+    const lightboxImg = document.getElementById('lightbox-img');
+    const lightboxCaption = document.getElementById('lightbox-caption');
+    const lightboxCounter = document.getElementById('lightbox-counter');
+
+    function updateLightboxContent() {
+      const item = galleryItems[currentLightboxIndex];
+      lightboxImg.src = item.src;
+      lightboxImg.alt = item.caption;
+      lightboxCaption.textContent = item.caption;
+      lightboxCounter.textContent = `${currentLightboxIndex + 1} из ${galleryItems.length}`;
+    }
+
+    function openLightbox(index) {
+      currentLightboxIndex = index;
+      updateLightboxContent();
+      lightboxModal.classList.remove('hidden');
+      lightboxModal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeLightbox() {
+      lightboxModal.classList.add('hidden');
+      lightboxModal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    function changeLightbox(step) {
+      currentLightboxIndex = (currentLightboxIndex + step + galleryItems.length) % galleryItems.length;
+      updateLightboxContent();
+    }
+
+    lightboxModal.addEventListener('click', closeLightbox);
+
+    // Управление модальными окнами с клавиатуры
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        if (!leadModal.classList.contains('hidden')) closeLeadModal();
+        if (!lightboxModal.classList.contains('hidden')) closeLightbox();
+      }
+      if (!lightboxModal.classList.contains('hidden')) {
+        if (e.key === 'ArrowRight') changeLightbox(1);
+        if (e.key === 'ArrowLeft') changeLightbox(-1);
+      }
+    });
+  </script>
+</body>
+</html>
